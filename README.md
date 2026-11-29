@@ -97,7 +97,8 @@ The implementation combines consumer-lag observability, duplicate handling, an i
 
 - [567-labs/instructor](https://github.com/567-labs/instructor/pull/2434) — traced caller-owned message mutation across providers; proposed fixes were consolidated into a merged maintainer PR with original contributor authorship preserved.
 - [langchain-ai/langgraph](https://github.com/langchain-ai/langgraph/issues/8314) — root-cause analysis of state-channel reference transparency.
-- [Aiven-Open/karapace](https://github.com/Aiven-Open/karapace/issues/1329) — reported and traced a RecursionError involving self-referential JSON Schema compatibility checking.
+- [Aiven-Open/karapace](https://github.com/Aiven-Open/karapace/issues/1329) — reported and traced a RecursionError involving self-referential JSON Schema compatibility checking; independently reproduced by another contributor, with a fix proposed.
+- [Aiven-Open/pghoard](https://github.com/Aiven-Open/pghoard/issues/659) — identified a concurrency issue in upload progress tracking; independently reproduced by another contributor, with an ownership-aware fix proposed.
 
 ## Technologies
 
