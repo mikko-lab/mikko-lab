@@ -97,7 +97,8 @@ Toteutus yhdistää kuluttajaviiveen seurannan, duplikaattien käsittelyn, erill
 
 - [567-labs/instructor](https://github.com/567-labs/instructor/pull/2434) — kutsujan viestidatan mutaation jäljitys eri providereissa; ehdotetut korjaukset yhdistettiin ylläpitäjän hyväksyttyyn PR:ään alkuperäinen tekijyys säilyttäen.
 - [langchain-ai/langgraph](https://github.com/langchain-ai/langgraph/issues/8314) — tilakanavien referenssitransparenssin juurisyyanalyysi.
-- [Aiven-Open/karapace](https://github.com/Aiven-Open/karapace/issues/1329) — itseensä viittaavan JSON Scheman yhteensopivuustarkistuksen RecursionError-virheen raportointi ja jäljitys.
+- [Aiven-Open/karapace](https://github.com/Aiven-Open/karapace/issues/1329) — itseensä viittaavan JSON Scheman yhteensopivuustarkistuksen RecursionError-virheen raportointi ja jäljitys; toinen kehittäjä toisti virheen riippumattomasti ja ehdotti korjausta.
+- [Aiven-Open/pghoard](https://github.com/Aiven-Open/pghoard/issues/659) — rinnakkaisten latausyritysten edistymisseurannan virheen tunnistaminen; toinen kehittäjä toisti virheen riippumattomasti ja ehdotti latausyrityskohtaiseen omistajuuteen perustuvaa korjausta.
 
 ## Teknologiat
 
